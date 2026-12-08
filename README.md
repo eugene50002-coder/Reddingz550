@@ -1,4 +1,4 @@
-100+ unblocked websites
+100+ unblocked? proxys
 
 🌐 Cherri:
 
@@ -364,4 +364,5 @@ specialedsupport.elkdistrict.help
 Granadahilledu.e-rex.com 
 Hotdogisgoated.e-rex.com 
 
-Credits: Tim8
+Credits: Tim
+ Games (under construction)

@@ -252,5 +252,55 @@ Velera
 peo.brgv-os.ro
 rch.colloky.com.pe
 
+Bull33:
+superreadsheets.s3.dualstack.us-east-1.amazonaws.com/index.html
+s3.amazonaws.com/superreadsheets/index.html
+s3.us-east-1.amazonaws.com/superreadsheets/index.html
+s3.dualstack.us-east-1.amazonaws.com/superreadsheets/index.html
+superreadsheets.s3.amazonaws.com/logo.svg
+superreadsheets.s3.us-east-1.amazonaws.com/logo.svg
+superreadsheets.s3.dualstack.us-east-1.amazonaws.com/logo.svg
+
+Follow my Tik Tok (Road to 500, then 1k!):
+  / bull33yt   
+
+Fern:
+forsurereading.s3.dualstack.us-east-1.amazonaws.com/index.svg
+s3.amazonaws.com/forsurereading/index.svg
+s3.us-east-1.amazonaws.com/forsurereading/index.svg
+s3.dualstack.us-east-1.amazonaws.com/forsurereading/index.svg
+ilybull.s3.amazonaws.com/index.html
+ilybull.s3.us-east-1.amazonaws.com/index.html
+ilybull.s3.dualstack.us-east-1.amazonaws.com/index.html
+
+Cherri:
+bulliscute.s3.dualstack.us-east-1.amazonaws.com/math.html
+s3.amazonaws.com/bulliscute/math.html
+s3.us-east-1.amazonaws.com/bulliscute/math.html
+s3.dualstack.us-east-1.amazonaws.com/bulliscute/math.html
+bulliscute.s3.amazonaws.com/index.svg
+bulliscute.s3.us-east-1.amazonaws.com/index.svg
+bulliscute.s3.dualstack.us-east-1.amazonaws.com/index.svg
+
+Nocturne:
+s3.us-east-2.amazonaws.com/hellostarter/index.html
+s3.us-east-2.amazonaws.com/funmakerzone/index.html
+s3.us-east-2.amazonaws.com/easystartpage/index.html
+s3.us-east-2.amazonaws.com/mysetupcorner/index.html
+s3.us-east-2.amazonaws.com/startkitpage/index.html
+s3.us-east-2.amazonaws.com/hubsetupnow/index.html
+s3.us-east-2.amazonaws.com/brightstarthub/index.html
+s3.us-east-2.amazonaws.com/pagemakerfun/index.html
+s3.us-east-2.amazonaws.com/cozystartpage/index.html
+s3.us-east-2.amazonaws.com/simplesetupnow/index.html
+s3.us-east-2.amazonaws.com/freshstartkit/index.html
+
+Xylora:
+znb5tgl0ns.nutra-it.co.kr/
+wusntjnkmd.customiseta.com.br/
+yuarscsal6.spboootransauto.ru/
+xv9jly5y6k.vdthe.com/
+x5kzw0j7k1.shadowsushi.com/
+notblocked.languageandthought.com/
 
 Credits: Tim8

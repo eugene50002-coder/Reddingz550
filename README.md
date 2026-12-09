@@ -516,6 +516,38 @@ fluoxetine.cfd/
 foodshopindo.sbs/
 fulcrumtheatreinc.com/
 
+Shadow:
+reviewscience.irispermuyaforkontheroad.com/
+studyliterature.medicfamiliecraiova.ro/
+brighthistorylessons.qnas.com.ve/
+masterenglish.zmengames.com/
+scholarastronomyprep.kissipo.org/
+activenotebook.pantaleonsoft.com/
+creativealgebra.jewless.org/
+poemspractice.atlconsultings.com/
+
+Nebulo:
+env-example.env.pm/
+free.drzags.com/
+chem.blitzlearning.space/
+giving.learn-turbo.org/
+nebulo.env.pm/
+help.env.pm/
+scp-6448.env.pm/
+batch.doriswel.com/
+bull.onlyfriendz.shop/
+
+Galaxy:
+s3.amazonaws.com/ribo-waks/op.html
+s3.amazonaws.com/orange-chromium/op.html
+s3.amazonaws.com/amber-haze/op.html
+s3.amazonaws.com/terracotta-coffee/op.html
+mcoobpkglp.scarboroughgymelites.ca/
+dnrlsrugsh.isoluxltda.cl/
+oloqnbmbpm.nextcomm.com.ar/
+daubmvvknr.colloky.com.pe/
+
+*UP TO DATE* ****DEC 8 26****
 Credits: Tim
 
  Games (under construction)
